@@ -12,6 +12,11 @@ Shift : C
 
 ## Penjelasan Kode & Fitur Aplikasi
 
+
+https://github.com/user-attachments/assets/94d5ce5b-355c-4cdb-b3db-abfb966e6c3c
+
+
+
 ### 1. Model Data (Mapping JSON)
 
 - **`model/registrasi.dart`**
