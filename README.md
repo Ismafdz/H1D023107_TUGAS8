@@ -5,7 +5,7 @@ Proyek ini merupakan implementasi tugas praktikum Pemrograman Mobile (Pertemuan 
 ---
 
 ## Informasi Pengembang
-Aplikasi ini dikembangkan oleh **Yaya** menggunakan bahasa pemrograman **Dart**. Fokus pengembangan diarahkan pada:
+Aplikasi ini dikembangkan oleh **Isma Fadhilatizzahra (H1D023107) Shift C** menggunakan bahasa pemrograman **Dart**. Fokus pengembangan diarahkan pada:
 - Logika navigasi
 - Validasi form
 - Struktur model data
